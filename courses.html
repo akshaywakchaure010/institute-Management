@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses Details</title>
+</head>
+<style>
+    nav{
+        position: fixed;
+        top: 0px;
+        left: 0px;
+        color: #49225B;
+        background-color: white;
+        max-height: 20px;
+        padding: 20px;
+        font-family:cursive;
+        font-size: 20px;
+        word-spacing: 20px;
+        width: 100%;
+        z-index: 1;
+    }
+    a:link{
+     color: #49225B;
+     text-decoration: none;
+    }
+    body{
+            background-color: #6E3482;
+    }
+    h1{
+        text-align: center;
+        font-size: 60px;
+        color: #F5EBFA;
+        margin-top: 100px;
+    }
+    .all-divs{
+        position: relative;
+        height: 1000px;
+        width: 100%;
+        
+    }
+    .java-div{
+        /* background-color: #FFFFFF; */
+        position: absolute;
+        left: 30px;
+        background: -webkit-linear-gradient(top ,#E7DBEF,#A56ABD);
+        border: 2px solid white;
+        border-radius:15px;
+        box-shadow:2px 2px 25px #450160;
+        height: 300px;
+        width: 600px;
+        padding:30px;
+        margin: 50px;
+    }
+    .java-div-topics{
+        position: absolute;
+        right: 30px;
+        height: 300px;
+        width: 600px;
+        padding:5px;
+        margin: 20px;
+        color:#F5EBFA;
+        font-size: 36px;
+        line-height: 60px;
+    }
+
+    
+    .python-div{
+        /* background-color: #FFFFFF; */
+        position: absolute;
+        right: 30px;
+        background: -webkit-linear-gradient(top ,#E7DBEF,#A56ABD);
+        border: 2px solid white;
+        border-radius:15px;
+        box-shadow:2px 2px 20px #450160;
+        height: 300px;
+        width: 600px;
+        padding:30px;
+        margin: 50px;
+    }
+    .python-div-topics{
+        position: absolute;
+        left: 30px;
+        height: 300px;
+        width: 600px;
+        padding:5px;
+        margin: 20px;
+        color:#F5EBFA;
+        font-size: 36px;
+        line-height: 60px;
+    }
+    .cpp-div{
+        /* background-color: #FFFFFF; */
+        position: absolute;
+        left: 30px;
+        background: -webkit-linear-gradient(top ,#E7DBEF,#A56ABD);
+        border: 2px solid white;
+        border-radius:15px;
+        box-shadow:2px 2px 20px #450160;
+        height: 300px;
+        width: 600px;
+        padding:30px;
+        margin: 50px;
+    }
+    .cpp-div-topics{
+        position: absolute;
+        right: 30px;
+        height: 300px;
+        width: 600px;
+        padding:5px;
+        margin: 20px;
+        color:#F5EBFA;
+        font-size: 36px;
+        line-height: 60px;
+    }
+    .c-div{
+        /* background-color: #FFFFFF; */
+        position: absolute;
+        right: 30px;
+
+        background: -webkit-linear-gradient(top ,#E7DBEF,#A56ABD);
+        border: 2px solid white;
+        border-radius:15px;
+        box-shadow:2px 2px 20px #450160;
+        height: 300px;
+        width: 600px;
+        padding:30px;
+        margin: 50px;
+    }
+    .c-div-topics{
+        position: absolute;
+        left: 30px;
+        height: 300px;
+        width: 600px;
+        padding:5px;
+        margin: 20px;
+        color:#F5EBFA;
+        font-size: 36px;
+        line-height: 60px;
+    }
+    .web-div{
+        /* background-color: #FFFFFF; */
+        position: absolute;
+        left: 30px;
+        
+        background: -webkit-linear-gradient(top ,#E7DBEF,#A56ABD);
+        border: 2px solid white;
+        border-radius:15px;
+        box-shadow:2px 2px 20px #450160;
+        height: 300px;
+        width: 600px;
+        padding:30px;
+        margin: 50px;
+    }
+    .web-div-topics{
+        position: absolute;
+        right: 30px;
+        height: 300px;
+        width: 600px;
+        padding:5px;
+        margin: 20px;
+        color:#F5EBFA;
+        font-size: 30px;
+        line-height: 60px;
+    }
+    dt{
+        font-weight: bold;
+        font-size: 30px;
+        text-shadow: 2px 2px 5px whitesmoke;
+        font-family:Arial, Helvetica, sans-serif;
+        color: #49225B;
+    }
+    td{
+        font-size: 25px;
+        color: black;
+        text-shadow: 2px 2px 5px #4e4444;
+    }
+    dd{
+        font-weight: 300
+    }
+    button{
+        background-color: red;
+        border-radius: 5px;
+        height: 40px;
+        width: 100px;
+        color:white;
+        font-weight: bold;
+        font-size: 15px;
+    }
+    /* this is footer  */
+    footer{
+        background-color: #49225B;
+        height: 300px;
+        width: 100%;
+        
+    }
+    .footer-table{
+        height: 200px;
+        width: 100%;
+        text-align: center;
+        
+        color: white;
+        
+    }
+    p{
+        text-align: center;
+        color: white;
+    }
+    hr{
+        width: 100%;
+    }
+</style>
+<body>
+    <nav><b>Coding Classes</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="./index.html">Home</a>
+        <a href="./register.html">Register </a>
+        <a href="./reviews.html">Reviews</a>
+        <a href="./about.html">About </a>
+    </nav>
+    <h1>Course Details</h1>
+
+    <div class="all-divs">
+        <div class="java-div">
+            <dl class="java-div-dl">
+                <dt>Java</dt>
+                <dd>Java is a high-level, class-based, and object-oriented programming language. Originally developed by James Gosling at Sun Microsystems and released in 1995, it is now owned by Oracle Corporation</dd>
+            </dl>
+            <ul class="java-div-ul">
+                <table class="java-div-ul-table">
+                    <tr>
+                        <td>Course Duration :</td>
+                        <td>7th Month</td>
+                    </tr>
+                    <tr>
+                        <td>Course Fees :</td>
+                        <td>2500 $</td>
+                    </tr>
+                    <tr>
+                        <td>Course Time :</td>
+                        <td>09:30 am to 01:00 pm</td>
+                    </tr>
+                </table>
+            </ul>
+            <a id="java-div-ul-table-link" href="./register.html"><button>Register</button></a>
+        </div>
+        <div class="java-div-topics">
+            <h3>Topics</h3>
+            <ol class="java-div-topics-ol">
+                <li>Core Java Fundamentals</li>
+                <li>Object-Oriented Programming (OOP)</li>
+                <li>Advanced Java & Utilities</li>
+                <li>Enterprise & Professional Development</li>
+            </ol>
+        </div>
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        <div class="python-div-topics">
+            <h3>Topics</h3>
+            <ol class="python-div-topics-ol">
+                <li>Basic Python Topics (Foundation)</li>
+                <li>Intermediate Python Topics</li>
+                <li>Advanced Python Topics</li>
+                <li>Specialized Fields</li>
+            </ol>
+        </div>
+        <div class="python-div">
+            <dl class="python-div-dl">
+                <dt>Python</dt>
+                <dd>Java is a high-level, class-based, and object-oriented programming language. Originally developed by James Gosling at Sun Microsystems and released in 1995, it is now owned by Oracle Corporation</dd>
+            </dl>
+            <ul class="python-div-ul">
+                <table class="python-div-ul-table">
+                    <tr>
+                        <td>Course Duration :</td>
+                        <td>6th Month</td>
+                    </tr>
+                    <tr>
+                        <td>Course Fees :</td>
+                        <td>2000 $</td>
+                    </tr>
+                    <tr>
+                        <td>Course Time :</td>
+                        <td>09:30 am to 01:00 pm</td>
+                    </tr>
+                </table>
+            </ul>
+            <a id="python-div-ul-table-link" href="./register.html"><button>Register</button></a>
+        </div>
+        
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        
+        <div class="cpp-div">
+            <dl class="cpp-div-dl">
+                <dt>CPP</dt>
+                <dd>Java is a high-level, class-based, and object-oriented programming language. Originally developed by James Gosling at Sun Microsystems and released in 1995, it is now owned by Oracle Corporation</dd>
+            </dl>
+            <ul class="cpp-div-ul">
+                <table class="cpp-div-ul-table">
+                    <tr>
+                        <td>Course Duration :</td>
+                        <td>6th Month</td>
+                    </tr>
+                    <tr>
+                        <td>Course Fees :</td>
+                        <td>2000 $</td>
+                    </tr>
+                    <tr>
+                        <td>Course Time :</td>
+                        <td>09:30 am to 01:00 pm</td>
+                    </tr>
+                </table>
+            </ul>
+            <a id="cpp-div-ul-table-link" href="./register.html"><button>Register</button></a>
+        </div>
+        <div class="cpp-div-topics">
+            <h3>Topics</h3>
+            <ol class="cpp-div-topics-ol">
+                <li>Foundations & Syntax</li>
+                <li>Operators & Control Flow</li>
+                <li>Functions & Modular Programming</li>
+                <li>Advanced Concepts</li>
+            </ol>
+        </div>
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        <div class="c-div-topics">
+            <h3>Topics</h3>
+            <ol class="c-div-topics-ol">
+                <li>Beginner: Fundamentals</li>
+                <li>Intermediate: Core Concepts</li>
+                <li>Advanced: Professional Development</li>
+                <li>Standard Template Library (STL)</li>
+                <li>Advanced Topics</li>
+            </ol>
+        </div>
+            <div class="c-div">
+            <dl class="c-div-dl">
+                <dt>C</dt>
+                <dd>Java is a high-level, class-based, and object-oriented programming language. Originally developed by James Gosling at Sun Microsystems and released in 1995, it is now owned by Oracle Corporation</dd>
+            </dl>
+            <ul class="c-div-ul">
+                <table class="c-div-ul-table">
+                    <tr>
+                        <td>Course Duration :</td>
+                        <td>6th Month</td>
+                    </tr>
+                    <tr>
+                        <td>Course Fees :</td>
+                        <td>2000 $</td>
+                    </tr>
+                    <tr>
+                        <td>Course Time :</td>
+                        <td>09:30 am to 01:00 pm</td>
+                    </tr>
+                </table>
+            </ul>
+            <a id="c-div-ul-table-link" href="./register.html"><button>Register</button></a>
+        </div><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        <div>
+            <div class="web-div">
+            <dl class="web-div-ul">
+                <dt>Web developemente</dt>
+                <dd>Java is a high-level, class-based, and object-oriented programming language. Originally developed by James Gosling at Sun Microsystems and released in 1995, it is now owned by Oracle Corporation</dd>
+            </dl>
+            <ul class="web-div-ul">
+                <table class="web-div-ul-table">
+                    <tr>
+                        <td>Course Duration :</td>
+                        <td>6th Month</td>
+                    </tr>
+                    <tr>
+                        <td>Course Fees :</td>
+                        <td>2000 $</td>
+                    </tr>
+                    <tr>
+                        <td>Course Time :</td>
+                        <td>09:30 am to 01:00 pm</td>
+                    </tr>
+                </table>
+            </ul>
+            <a id="web-div-ul-table-link" href="./register.html"><button>Register</button></a>
+        </div>
+    </div>
+    <div class="web-div-topics">
+            <h3>Topics</h3>
+            <ol class="web-div-topics-ol">
+                <li>Front-End Development (The User Interface)</li>
+                <li>Back-End Development (The Server-Side)</li>
+                <li>Databases and Data Management</li>
+                <li>Development Tools & DevOps</li>
+                <li>Specialized & Emerging Topics</li>
+            </ol>
+        </div>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <br><br><br>
+    <footer class="footer">
+        <table class="footer-table">
+            <tr>
+                <th>About Us</th>
+                <th>Help Community</th>
+                <th>Resources</th>
+            </tr>
+            <tr>
+                <td>About OpenLearning</td>
+                <td>Community Guidelines</td>
+                <td>OpenLearning Blog</td>
+            </tr>
+            <tr>
+                <td>Teach a Course</td>
+                <td>Ask the Community</td>
+                <td>Educator Guides</td>
+            </tr>
+            <tr>
+                <td>Browse All Courses</td>
+                <td>Contact Support</td>
+                <td>OpenLearning Ambassador Program</td>
+            </tr>
+        </table>
+        <hr>
+        <p class="">© 2026 OpenLearning Limited | entitydesign.com</p>
+    </footer>
+</body>
+</html>

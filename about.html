@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
+</head>
+<style>
+    nav{
+        position: fixed;
+        top: 0px;
+        left: 0px;
+        color: #49225B;
+        background-color: white;
+        max-height: 20px;
+        padding: 20px;
+        font-family:cursive;
+        font-size: 20px;
+        word-spacing: 20px;
+        width: 100%;
+        z-index: 1;
+    }
+    a:link{
+     color: #49225B;
+     text-decoration: none;
+    }
+    .main-div{
+        background-color: #FFFFFF;
+        box-shadow: 2px 2px 15px darkblue;
+        width: 300px;
+        /* height: 300px; */
+        margin-top: 150px;
+        margin-left: 300px;
+        padding: 50px;
+    }
+    h1{
+        text-align: right;
+    }
+.main-div-form-input{
+    border: none;
+    height: 30px;
+    width: 300px;
+    font-size: 18px;
+}
+.main-div-form-textarea{
+    border: none;
+    height: 50px;
+    width: 300px;
+    font-size: 18px;
+}
+.main-div-form-button{
+    background-color: #ae00ff;
+    height: 30px;
+    width: 100px;
+    color:#FFFFFF;
+    font-weight: 400;
+}
+hr{
+    border-color: #ae00ff;
+}
+/* this is footer  */
+    footer{
+        background-color: #49225B;
+        height: 300px;
+        width: 100%;
+        padding: 30px;
+    }
+    .footer-table{
+        height: 200px;
+        width: 100%;
+        text-align: center;
+        margin: 40px;
+        color:#FFFFFF;
+        color: white;
+        
+    }
+    p{
+        text-align: center;
+        color:white;
+    }
+    #hr2{
+        width: 100%;
+        color: black;
+    }
+</style>
+<body>
+    <nav><b>Coding Classes</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="./index.html">Home</a>
+        <a href="./courses.html">Courses</a> 
+        <a href="./register.html">Register </a>
+        <a href="./reviews.html">Reviews</a>
+    </nav>
+    <div class="main-div">
+        <h1>Contact Us</h1><br>
+        <form class="main-div-form" action="">
+            <label class="main-div-form-label" for="">
+                <input class="main-div-form-input" type="text" placeholder="Enter Your Name">
+            </label><hr>
+             <br><br>
+            <label class="main-div-form-label" for="">
+                <input class="main-div-form-input" type="email" placeholder="Enter Your Email">
+            </label> <hr>
+            <br><br>
+            <textarea class="main-div-form-textarea" name="" id="" placeholder="Enter The Address"></textarea>
+            <hr>
+            <br><br>
+            <button class="main-div-form-button">Submit</button>
+        </form>
+    </div>
+    <br><br><br>
+    <footer class="footer">
+        <table class="footer-table">
+            <tr>
+                <th>About Us</th>
+                <th>Help Community</th>
+                <th>Resources</th>
+            </tr>
+            <tr>
+                <td>About OpenLearning</td>
+                <td>Community Guidelines</td>
+                <td>OpenLearning Blog</td>
+            </tr>
+            <tr>
+                <td>Teach a Course</td>
+                <td>Ask the Community</td>
+                <td>Educator Guides</td>
+            </tr>
+            <tr>
+                <td>Browse All Courses</td>
+                <td>Contact Support</td>
+                <td>OpenLearning Ambassador Program</td>
+            </tr>
+        </table>
+        <hr id="hr2">
+        <p class="">© 2026 OpenLearning Limited | entitydesign.com</p>
+    </footer>
+</body>
+</html>

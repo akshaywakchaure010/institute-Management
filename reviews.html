@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews</title>
+</head>
+<style>
+    nav{
+        position: fixed;
+        top: 0px;
+        left: 0px;
+        color: #49225B;
+        background-color: white;
+        max-height: 20px;
+        padding: 20px;
+        font-family:cursive;
+        font-size: 20px;
+        word-spacing: 20px;
+        width: 100%;
+        z-index: 1;
+    }
+    a:link{
+     color: #49225B;
+     text-decoration: none;
+    }
+    body{
+        background-color:rgb(191, 149, 240);
+    }
+    .div-main{
+        /* background-color: #A56ABD; */
+        background: -webkit-linear-gradient(top,#bb96ce ,#733d85 );
+        width: 480px;
+        padding: 60px;
+        line-height: 30px;
+        margin-left: 500px;
+        margin-top: 150px;
+        box-shadow: 2px 2px 16px rgb(68, 48, 48);
+
+    }
+    .div-main-form{
+        font-size: 25px;
+        text-shadow: 2px 2px 5px #050007;
+        color: white;
+    }
+    h5{
+        text-align: center;
+    }
+    h1{
+        text-align: center;
+    }
+    .div-main-form-label-input{
+        height: 25px;
+        width: 450px;
+    }
+    .div-main-form-label-select-course{
+        height: 30px;
+        width: 300px;
+    }
+    .div-main-form-label-select{
+        height: 30px;
+        width: 450px;
+    }
+    .div-main-form-button{
+        height: 40px;
+        width: 150px;
+    }
+
+    /* this is footer  */
+    footer{
+        background-color: #49225B;
+        height: 300px;
+        width: 100%;
+        padding: 30px;
+    }
+    .footer-table{
+        height: 200px;
+        width: 100%;
+        text-align: center;
+        margin: 40px;color: white;
+        
+    }
+    p{
+        text-align: center;
+        color: white;
+    }
+    hr{
+        width: 100%;
+    }
+</style>
+<body>
+    <nav><b>Coding Classes</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="./index.html">Home</a>
+        <a href="./courses.html">Courses</a> 
+        <a href="./register.html">Register </a>
+        <a href="./about.html">About </a>
+    </nav>
+    <div class="div-main">
+        <form class="div-main-form" action="">
+            <h1>Student Feedback</h1>
+            <h5>Please help us improve our courses by filling out this form</h5>
+            <label id="div-main-form-label" for="">
+                Student Name :<br><input class="div-main-form-label-input" type="text" placeholder="Enter Full Name">
+            </label><br><br>
+            <label id="div-main-form-label" for="">
+                Email :<br><input class="div-main-form-label-input" type="email" placeholder="example123@gmail.com">
+            </label><br><br>
+            <label id="div-main-form-label" for="">
+                Phone No :<br><input class="div-main-form-label-input" type="text" placeholder="Enter Phone Number">
+            </label><br><br>
+            Course :&nbsp;<select class="div-main-form-label-select-course" name="" id="">
+                <option value="">Select Any One</option>
+                <option value="">Java</option>
+                <option value="">Python</option>
+                <option value="">CPP</option>
+                <option value="">C</option>
+                <option value="">Web</option>
+            </select>
+            <br><br>
+            "why did you chose this course?"<br>
+            <select class="div-main-form-label-select" name="" id="">
+                <option value="">Select Any One</option>
+                <option value="">Degree Requirement</option>
+                <option value="">Personal Intrest</option>
+            </select>
+            <br><br>
+            "Lavel of knowledgeon start of course."
+            <select class="div-main-form-label-select" name="" id="">
+                <option value="">Select Any One</option>
+                <option value="">Very Good</option>
+                <option value="">Good</option>
+                <option value="">Fair</option>
+                <option value="">Poor</option>
+                <option value="">Very Poor</option>
+            </select><br><br>
+            "Level of effort invested in course."<br>
+            <select class="div-main-form-label-select" name="" id="">
+                <option value="">Select Any One</option>
+                <option value="">Very Good</option>
+                <option value="">Good</option>
+                <option value="">Fair</option>
+                <option value="">Poor</option>
+                <option value="">Very Poor</option>
+            </select><br><br>
+            "Level of Knowledge at the end ofcourse."<br>
+            <select class="div-main-form-label-select" name="" id="">
+                <option value="">Select Any One</option>
+                <option value="">Very Good</option>
+                <option value="">Good</option>
+                <option value="">Fair</option>
+                <option value="">Poor</option>
+                <option value="">Very Poor</option>
+            </select><br><br>
+            "Level of comunication"<br>
+            <select class="div-main-form-label-select" name="" id="">
+                <option value="">Select Any One</option>
+                <option value="">Very Good</option>
+                <option value="">Good</option>
+                <option value="">Fair</option>
+                <option value="">Poor</option>
+                <option value="">Very Poor</option>
+            </select><br><br>
+            "Would you recommend this to other students?"<br>
+            <select class="div-main-form-label-select" name="" id="">
+                <option value="">Select Any One</option>
+                <option value="">Yes</option>
+                <option value="">No</option>
+                <option value="">Not sure</option>
+            </select><br><br>
+
+            <button class="div-main-form-button">Submit</button>
+
+        </form>
+    </div>
+    <br><br>
+    <br><br><br>
+    <footer class="footer">
+        <table class="footer-table">
+            <tr>
+                <th>About Us</th>
+                <th>Help Community</th>
+                <th>Resources</th>
+            </tr>
+            <tr>
+                <td>About OpenLearning</td>
+                <td>Community Guidelines</td>
+                <td>OpenLearning Blog</td>
+            </tr>
+            <tr>
+                <td>Teach a Course</td>
+                <td>Ask the Community</td>
+                <td>Educator Guides</td>
+            </tr>
+            <tr>
+                <td>Browse All Courses</td>
+                <td>Contact Support</td>
+                <td>OpenLearning Ambassador Program</td>
+            </tr>
+        </table>
+        <hr>
+        <p class="">© 2026 OpenLearning Limited | entitydesign.com</p>
+    </footer>
+</body>
+</html>

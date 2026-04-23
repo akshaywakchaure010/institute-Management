@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<style>
+    nav{
+        position: fixed;
+        top: 0px;
+        left: 0px;
+        color: #49225B;
+        background-color: white;
+        max-height: 20px;
+        padding: 20px;
+        font-family:cursive;
+        font-size: 20px;
+        word-spacing: 20px;
+        width: 100%;
+        z-index: 1;
+    }
+    a:link{
+     color: #49225B;
+     text-decoration: none;
+    }
+
+    
+    h1{
+        margin-top: 100px;
+        text-align: center;
+    }
+    .formR{
+        border: 2px solid #d5a5e7;
+        border-radius: 20px;
+        /* background-color: #d5a5e7; */
+        background: -webkit-linear-gradient(top,#c393d7 ,#af50cf );
+        margin-left: 325px;
+        margin-top: 10px ;
+        width: 700px;
+        /* height: 800px; */
+        padding: 80px;
+        font-size: 20px;
+        filter: drop-shadow(2px 2px 15px #4c1c64);
+        
+        line-height: 35px;
+    }
+    
+     input{
+        border-radius: 8px;
+        height: 30px;
+        width: 400px;
+
+     }
+     input:hover{
+        border-color: red;
+     }
+     textarea:hover{
+        border-color: red;
+     }
+     textarea{
+        border-radius: 8px;
+      
+        height: 80px;
+        width: 550px;
+     }
+     select:hover{
+        border-color: red;
+     }
+     .birth{
+        border-radius: 8px;
+        height: 30px;
+        width: 150px;
+        text-align: center;
+     }
+     .gender{
+        height: 20px;
+        width: 20px;
+     }
+     #course{
+        height: 20px;
+        width: 20px;
+     }
+     #branch{
+        border-radius: 8px;
+        height: 30px;
+        width: 180px;
+        text-align: center;
+
+     }
+     .submit{
+        border-radius: 8px #49225B;
+        background-color: #49225B;
+        color: #F5EBFA;
+        height: 30px;
+        width: 150px;
+        text-align: center;
+     }
+
+     .error{
+        color: red;
+        font-size: 14px;
+     }
+     /* this is footer  */
+    footer{
+        background-color: #49225B;
+        height: 300px;
+        width: 100%;
+        padding: 30px;
+    }
+    .footer-table{
+        height: 200px;
+        width: 100%;
+        text-align: center;
+        margin: 40px;
+        color: white;
+        
+    }
+
+    p{
+        text-align: center;
+        color: white;
+    }
+    hr{
+        width: 100%;
+    }
+
+</style>
+<body>
+
+    <nav><b>Coding Classes</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a href="./index.html">Home</a>
+        <a href="./courses.html">Courses</a> 
+    
+        <a href="./review.html">Reviews</a>
+        <a href="./about.html">About </a>
+    </nav>
+    <br>
+    <h1>Registration Form</h1><br>
+    <form action=""  onsubmit="return valid()">
+        
+        <label for="">
+            Student Name :&nbsp;&nbsp;&nbsp;<input id="sname" type="text" placeholder="Enter Full Name" >
+            <p id="snameerror" class="error"></p>
+        </label><br><br>
+        <label for="">
+            Father Name &nbsp;:&nbsp;&nbsp;&nbsp;&nbsp;<input id="fname" type="text" placeholder="Enter Father Name" >
+            <p id="fnameerror" class="error"></p>
+        </label><br><br>
+        <label for="">
+           Mother Name &nbsp;:&nbsp;&nbsp;&nbsp;<input id="mname" type="text" placeholder="Enter Mother Name" >
+           <p id="mnameerror" class="error"></p>
+        </label><br><br>
+        <label for="">
+            Phone No &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;&nbsp;<input id="pno" type="text" placeholder="Enter Phone No." >
+            <p id="phoneerror" class="error"></p>
+        </label><br><br>
+        <label for="">
+            Email &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;:&nbsp;&nbsp;&nbsp;<input id="email" type="email" placeholder="Enter Email Address" >
+            <p id="emailerror" class="error"></p>
+        </label><br><br>
+        <label for="">
+           Birth date :&nbsp;<input id="" class="birth" type="date" placeholder="Enter Birth date" >
+           &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Gender :
+           &nbsp;<input class="gender" type="radio"id=""  name="test"> Male<input class="gender" type="radio"id="" name="test"> Female
+        </label><br><br>
+        
+        <label for="">
+           Branch : <select id="branch" name="" >
+                <option value="">---select Branch---</option>
+                <option value="">BCS</option>
+                <option value="">BCA</option>
+                <option value="">MCS</option>
+                <option value="">MCA</option>
+           </select>
+        </label><br><br>
+        <label for="">
+            Course :&nbsp;&nbsp;&nbsp;<input id="course" type="checkbox">&nbsp;java&nbsp;&nbsp;&nbsp;
+                    <input id="course" type="checkbox">&nbsp;python &nbsp;&nbsp;&nbsp;
+                    <input id="course" type="checkbox">&nbsp;cpp&nbsp;&nbsp;&nbsp;
+                    <input id="course" type="checkbox">&nbsp;c &nbsp;&nbsp;&nbsp;
+                    <input id="course" type="checkbox">&nbsp;web 
+                            
+        </label>
+        <br><br>
+        <label for="">
+            Address :<br>
+            <textarea name="" id="address" placeholder="address"></textarea>
+        </label><br><br>
+
+        <button id="submit" class="submit" type="submit" >Submit</button>
+    </form>
+
+
+    <br><br><br>
+    <footer class="footer">
+        <table class="footer-table">
+            <tr>
+                <th>About Us</th>
+                <th>Help Community</th>
+                <th>Resources</th>
+            </tr>
+            <tr>
+                <td>About OpenLearning</td>
+                <td>Community Guidelines</td>
+                <td>OpenLearning Blog</td>
+            </tr>
+            <tr>
+                <td>Teach a Course</td>
+                <td>Ask the Community</td>
+                <td>Educator Guides</td>
+            </tr>
+            <tr>
+                <td>Browse All Courses</td>
+                <td>Contact Support</td>
+                <td>OpenLearning Ambassador Program</td>
+            </tr>
+        </table>
+        <hr>
+        <p class="">© 2026 OpenLearning Limited | entitydesign.com</p>
+    </footer>
+
+    <script>
+        function valid(){
+            let snane=document.getElementById("sname").value.trim();
+            let fname=document.getElementById("fname").value.trim();
+            let mname=document.getElementById("mname").value.trim();
+            let phone=document.getElementById("pno").value.trim();
+            let email=document.getElementById("email").value.trim();
+            let address=document.getElementById("address").value.trim();
+
+
+            let snameerror=document.getElementById("snameerror");
+            let fnameerror=document.getElementById("fnameerror");
+            let mnameerror=document.getElementById("mnameerror");
+            let phoneerror=document.getElementById("phoneerror");
+            let emailerror=document.getElementById("emailerror");
+            let addresserror=document.getElementById("addresserror");
+
+            snameerror.innerHTML="";
+            fnameerror.innerHTML="";
+            mnameerror.innerHTML="";
+            phoneerror.innerHTML="";
+            emailerror.innerHTML="";
+            addresserror.innerHTML="";
+
+            let isValid = true; 
+
+            if(sname===""){
+                snameerror.innerHTML="User name required";
+                isvalid=false;
+            }
+            if(fname===""){
+                snameerror.innerHTML="Father name required";
+                isvalid=false;
+            }
+            if(mname===""){
+                snameerror.innerHTML="Mother name required";
+                isvalid=false;
+            }
+
+            let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+            if (email === "") {
+            emailerror.innerHTML = "Email is required.";
+            isValid = false;
+
+            } else if (!email.match(emailPattern)) {
+                emailerror.innerHTML = "Enter a valid email.";
+                isValid = false;
+            }
+
+            if(phone===""){
+                phoneerror.innerHTML=" phone number is required";
+            }
+
+            else if (phone.length < 10) {
+            phonerror.innerHTML = " Enter Valid Number.";
+            isValid = false;
+            }
+
+            if(address===""){
+                addresserror.innerHTML="Enter Address required";
+                isvalid=false;
+            }
+
+            return isValid;
+        }
+
+    </script>
+    
+</body>
+</html>
